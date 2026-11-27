@@ -1,0 +1,21 @@
+land-the-branch
+
+This project contains a modified version of
+skills/finishing-a-development-branch/SKILL.md from
+https://github.com/obra/superpowers (Jesse Vincent), licensed under the
+MIT License (see LICENSE). Source revision:
+22f0b463e7a5e579904dd6211a520321035526f7.
+
+Modified by Rayen Kamta / GeeksDoByte (Rayen@geeksdobyte.com), 2026.
+
+Changes: renamed to land-the-branch; rewrote as a shorter, self-contained
+SKILL.md (225 -> about 95 lines); removed the announce-at-start line and
+references to Superpowers-owned worktrees; merged the six original steps
+into five (base-branch confirmation folded into environment detection);
+collapsed environment detection into one shell block that also captures
+the main repo root and current branch, using variable names that do not
+shadow git's GIT_DIR environment variable; merged the two option menus
+into one menu with a detached-HEAD rule; condensed each option's
+instructions and the discard confirmation flow; turned the cleanup
+section into a three-case list; replaced the Quick Reference and Common
+Rationalizations tables with a short Rules list.
